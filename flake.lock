@@ -25,11 +25,11 @@
     "upstream": {
       "flake": false,
       "locked": {
-        "lastModified": 1794679029,
-        "narHash": "sha256-EOk8LhDKZMfDK3pEvCGgLpHTv26wubmZvEzHkFxCGpg=",
+        "lastModified": 1794858684,
+        "narHash": "sha256-jOJnVDKQV5Al5Kv0lyJUGg0gnlOTHX/NdmgtMIVgpNA=",
         "owner": "alejandroqh",
         "repo": "framework-fingerprint-led-blink",
-        "rev": "c1f26e7b2b33cc249b3180342a546d3217683c46",
+        "rev": "4de0ff1b09e0dc5002d23d630bb171596f7322ad",
         "type": "github"
       },
       "original": {
